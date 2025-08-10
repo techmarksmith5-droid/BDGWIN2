@@ -1,0 +1,13 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Build Ultra-Premium Interactive Landing Page for Team Life Changer",
+        "details": "URGENT: Fix mobile scrolling issues and improve mobile compatibility. The current version has scrolling problems on mobile devices that need immediate resolution.",
+        "status": "completed",
+        "priority": "high"
+      }
+    }
+  }
+}
